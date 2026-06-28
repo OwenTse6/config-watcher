@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "config-watcher"
+version = "1.0.0"
+description = "A self-healing config watcher with a REST API"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.0",
+    "uvicorn[standard]==0.30.6",
+]
+
+[project.scripts]
+config-watcher = "watcher:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
