@@ -104,7 +104,7 @@ async def lifespan(app: FastAPI):
     # Start watcher in a background daemon thread when the API boots
     thread = threading.Thread(target=run_watcher, daemon=True)
     thread.start()
-    logger.info("API started — watcher thread launched.")
+    logger.info("API started - watcher thread launched.")
     yield
     logger.info("API shutting down.")
 

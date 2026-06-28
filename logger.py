@@ -6,6 +6,9 @@ Sets up a logger that writes to both the terminal and a log file.
 import logging
 import os
 from datetime import datetime
+import sys
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 
 LOG_DIR = os.path.join(os.path.dirname(__file__), "logs")
 
